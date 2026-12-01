@@ -44,3 +44,5 @@ RelapseGtk is licensed under the GNU General Public License, version 3 or later
 the app or a modified version, you must license the distributed work under
 the GPL and provide recipients with the corresponding source code. See
 [LICENSE](LICENSE) for the full terms.
+
+thanks deepseek ong i love vibecoding 
